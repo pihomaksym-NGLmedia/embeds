@@ -893,17 +893,17 @@
       t: t,
       isMobile: w < 760,
       pad: Math.round(lerp(14, 24, t)),
-      fTitle: Math.round(lerp(18, 30, t)),
+      fTitle: Math.round(lerp(18, 30, t)) - (w < 760 ? 0 : 1),
       fSub: Math.round(lerp(13, 17, t)),
       fBody: Math.round(lerp(13, 15, t)),
       fSmall: Math.round(lerp(11, 13, t)),
       fBig: Math.round(lerp(30, 64, t)),
-      dot: Math.round(lerp(12, 17, t)),
-      gap: Math.round(lerp(2, 4, t)),
-      dx: Math.round(lerp(2, 4, t)),
+      dot: Math.round(w < 760 ? lerp(12, 17, t) : lerp(12, 15, t)),
+      gap: Math.round(w < 760 ? lerp(2, 4, t) : lerp(2, 3, t)),
+      dx: Math.round(w < 760 ? lerp(2, 4, t) : 2),
       ring: lerp(2.5, 3, t),
       fBtn: Math.round(lerp(12, 15, t)),
-      vgap: Math.round(lerp(12, 16, t)),
+      vgap: Math.round(w < 760 ? lerp(12, 16, t) : 12),
       logoW: Math.round(lerp(96, 130, t))
     };
   }
